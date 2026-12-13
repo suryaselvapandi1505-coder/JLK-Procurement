@@ -38,4 +38,3 @@ jobs:
           name: JLK-Procurement-APK
           path: project/**/build/outputs/apk/debug/*.apk
           if-no-files-found: error
-          
